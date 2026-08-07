@@ -1,0 +1,1 @@
+# PROJETO-typescript-1.0
